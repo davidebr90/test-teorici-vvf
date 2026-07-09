@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# materiale estratto da dispense aziendali: non ridistribuito
+web/img/corso/
+web/img/pdf/

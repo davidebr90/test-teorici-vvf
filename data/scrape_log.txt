@@ -1,0 +1,41 @@
+[23:18:33] Conservati 294 quesiti da run precedente (FOR2)
+[23:18:33] FOR3: 35 gruppi trovati nell'indice
+[23:18:37] FOR3 gruppo 1/35 ok — totale 10 quesiti
+[23:18:41] FOR3 gruppo 2/35 ok — totale 20 quesiti
+[23:18:45] FOR3 gruppo 3/35 ok — totale 30 quesiti
+[23:18:49] FOR3 gruppo 4/35 ok — totale 40 quesiti
+[23:18:53] FOR3 gruppo 5/35 ok — totale 50 quesiti
+[23:18:57] FOR3 gruppo 6/35 ok — totale 60 quesiti
+[23:19:01] FOR3 gruppo 7/35 ok — totale 70 quesiti
+[23:19:05] FOR3 gruppo 8/35 ok — totale 80 quesiti
+[23:19:09] FOR3 gruppo 9/35 ok — totale 90 quesiti
+[23:19:13] FOR3 gruppo 10/35 ok — totale 100 quesiti
+[23:19:17] FOR3 gruppo 11/35 ok — totale 110 quesiti
+[23:19:21] FOR3 gruppo 12/35 ok — totale 120 quesiti
+[23:19:25] FOR3 gruppo 13/35 ok — totale 130 quesiti
+[23:19:29] FOR3 gruppo 14/35 ok — totale 140 quesiti
+[23:19:33] FOR3 gruppo 15/35 ok — totale 150 quesiti
+[23:19:37] FOR3 gruppo 16/35 ok — totale 160 quesiti
+[23:19:41] FOR3 gruppo 17/35 ok — totale 170 quesiti
+[23:19:45] FOR3 gruppo 18/35 ok — totale 180 quesiti
+[23:19:49] FOR3 gruppo 19/35 ok — totale 190 quesiti
+[23:19:53] FOR3 gruppo 20/35 ok — totale 200 quesiti
+[23:19:57] FOR3 gruppo 21/35 ok — totale 210 quesiti
+[23:20:01] FOR3 gruppo 22/35 ok — totale 220 quesiti
+[23:20:05] FOR3 gruppo 23/35 ok — totale 230 quesiti
+[23:20:09] FOR3 gruppo 24/35 ok — totale 240 quesiti
+[23:20:13] FOR3 gruppo 25/35 ok — totale 250 quesiti
+[23:20:17] FOR3 gruppo 26/35 ok — totale 260 quesiti
+[23:20:21] FOR3 gruppo 27/35 ok — totale 270 quesiti
+[23:20:25] FOR3 gruppo 28/35 ok — totale 280 quesiti
+[23:20:29] FOR3 gruppo 29/35 ok — totale 290 quesiti
+[23:20:33] FOR3 gruppo 30/35 ok — totale 300 quesiti
+[23:20:37] FOR3 gruppo 31/35 ok — totale 310 quesiti
+[23:20:41] FOR3 gruppo 32/35 ok — totale 320 quesiti
+[23:20:45] FOR3 gruppo 33/35 ok — totale 330 quesiti
+[23:20:49] FOR3 gruppo 34/35 ok — totale 340 quesiti
+[23:20:53] FOR3 gruppo 35/35 ok — totale 345 quesiti
+[23:20:53] COMPLETEZZA FOR2: 294/294 OK
+[23:20:53] COMPLETEZZA FOR3: 345/345 OK
+[23:20:53] Download 37 immagini...
+[23:21:31] Immagini scaricate: 37/37

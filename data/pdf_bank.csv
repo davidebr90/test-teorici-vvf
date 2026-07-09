@@ -1,0 +1,611 @@
+﻿number,type,question_text,option_a,option_b,option_c,correct_answer,chapter,page
+1,multiple_choice,Si definisce gas compresso:,un gas conservato ad una pressione maggiore della pressione atmosferica;,un gas liquefatto a temperatura ambiente mediante compressione;,un gas conservato a una pressione minore della pressione atmosferica.,A,1,2
+2,multiple_choice,I liquidi infiammabili sono classificati:,in base alla densità;,in base alla temperatura di infiammabilità;,in base al colore.,B,1,2
+3,multiple_choice,L'ossido di carbonio (CO) ha le seguenti caratteristiche:,colore bianco e odore di mandorle amare;,irritante per le vie respiratorie;,incolore ed inodore.,C,1,2
+4,multiple_choice,Durante un incendio si possono avere difficoltà respiratorie a causa:,della riduzione del tasso di azoto nell'aria;,della riduzione del tasso di ossigeno nell'aria;,della presenza di idrogeno nell'aria.,B,1,2
+5,multiple_choice,La probabilità che possa verificarsi un incendio aumenta:,con la quantità di materiali combustibili;,con la presenza di sorgenti di innesco;,con la quantità di liquidi infiammabili.,B,1,2
+6,multiple_choice,Perché avvenga la combustione sono necessari:,"combustibile, inerte, comburente;","combustibile innesco, inerte;","combustibile, innesco, comburente.",C,1,2
+7,multiple_choice,La mortalità per incendio nella maggioranza dei casi è da attribuire:,alla inalazione dei gas di combustione;,alle ustioni;,al crollo degli edifici.,A,1,2
+8,multiple_choice,Nel caso di un dardo di fuoco originato da una fuga di gas da una tubazione o da una flangia si procede immediatamente:,all'intercettazione della fuga di gas;,allo spegnimento con acqua;,allo spegnimento con schiuma,A,3,3
+9,multiple_choice,La classe antincendio di un edificio esprime:,la temperatura massima raggiungibile in un determinato incendio;,il tempo massimo per il quale le strutture mantengono la propria capacità portante;,l'altezza antincendio dell'edificio.,B,2,3
+10,multiple_choice,La resistenza a fuoco di una struttura si esprime in:,minuti;,Calorie;,°C,A,2,3
+11,multiple_choice,Con la sigla REI 120 si indica:,la reazione a fuoco di un elemento di finitura;,la capacità estinguente di una sostanza;,la resistenza a fuoco di un elemento strutturale.,C,2,3
+12,multiple_choice,Sull'etichetta di un estintore di tipo approvato devono essere riportati i seguenti dati:,soltanto il quantitativo dell'agente estinguente;,soltanto la pressione di stoccaggio dell'agente estinguente o del propellente;,"il tipo di agente estinguente, le modalità di utilizzo e le avvertenze.",C,2,3
+13,multiple_choice,Gli idranti esterni UNI 70 devono essere posizionati:,a ridosso dei muri perimetrali degli edifici;,in posizione nascosta e non segnalata;,in posizione sufficientemente distante dall'edificio (5 - 20 m).,C,2,3
+14,multiple_choice,Il flash over è:,l'istante di innesco dell'incendio;,l'istante di estinzione dell'incendio;,l'istante di propagazione generalizzata dell'incendio.,C,1,3
+15,multiple_choice,La resistenza al fuoco è:,"la capacità di un elemento strutturale o costruttivo di conservare per un determinato periodo di tempo la stabilità, la tenuta e l'isolamento termico specificati in una prova standard;",la temperatura massima raggiunta dall'elemento di un'opera durante un incendio;,il calore sviluppato durante un incendio.,A,2,4
+16,multiple_choice,Un cartello circolare rosso secondo il D.Lgs. n. 493/96 segnala:,un divieto;,un avvertimento;,una situazione di salvataggio e di soccorso.,A,2,4
+17,multiple_choice,Un cartello triangolare giallo secondo il D.Lgs. n. 493/96 segnala:,un pericolo;,un avvertimento;,una situazione di salvataggio e di soccorso.,B,2,4
+18,multiple_choice,Un cartello circolare azzurro secondo il D.Lgs. n. 493/96 segnala:,un pericolo;,un avvertimento;,una prescrizione,C,2,4
+19,multiple_choice,Le vie di fuga vengono segnalate:,con cartelli di colore rosso;,con cartelli di colore verde;,con cartelli di colore azzurro.,B,2,4
+20,multiple_choice,Gli estintori ad idrocarburi alogenati agiscono principalmente per:,raffreddamento;,inibizione della reazione di combustione;,soffocamento.,B,1,4
+21,multiple_choice,Per diminuire il pericolo d'incendio in un locale adibito allo stoccaggio di liquidi infiammabili si può:,aumentare la temperatura del locale;,dotare il locale di aperture di ventilazione naturale;,aumentare la pressione dell'aria nel locale.,B,2,4
+22,multiple_choice,Immagazzinando combustibili che sviluppano vapori più pesanti dell'aria il pericolo è maggiore:,in locali sotterranei;,in locali al piano terra;,in locali sopraelevati.,A,2,4
+23,multiple_choice,I tessuti di lana si possono classificare come:,infiammabili;,combustibili;,non combustibili,B,1,5
+24,multiple_choice,Le vie di accesso e/o di fuga devono aprirsi preferibilmente:,su anfratti;,su piazze o luoghi aperti;,su autorimesse,B,2,5
+25,multiple_choice,Le uscite di sicurezza dei locali devono avere ampiezza multipla di moduli da:,45 cm,60 cm,50 cm,B,2,5
+26,multiple_choice,Di norma la lunghezza del percorso di esodo deve essere non superiore a:,100 m;,30 m;,5 m,B,2,5
+27,multiple_choice,Delle seguenti coppie di grandezze fisiche quella che compare nel diagramma che descrive l'andamento di un incendio è:,temperatura - tempo;,tempo - pressione;,temperatura - pressione.,A,1,5
+28,multiple_choice,Un impianto automatico di estinzione assolve alla funzione di:,spegnimento dell'incendio;,inertizzazione preventiva dell'ambiente;,segnalazione acustica dell'incendio,A,2,5
+29,multiple_choice,Per la protezione da un incendio di un centro di calcolo è preferibile usare:,polvere;,idrocarburi alogenati;,acqua,B,2,5
+30,multiple_choice,Un impianto di estinzione ad acqua frazionata è un valido impianto per la protezione da incendi:,di classe A;,di classe B;,di classe E,A,2,5
+31,multiple_choice,Per la protezione da incendio di un apparecchio elettrico è preferibile usare:,un impianto sprinkler;,un impianto ad acqua frazionata;,polvere,C,2,6
+32,multiple_choice,Una rete antincendio con naspi è un impianto:,manuale,automatico;,semiautomatico,A,2,6
+33,multiple_choice,Le tubaziani dell'impianto idrico antincendio sono colorate:,in rosso,in verde;,in bianco.,A,2,6
+34,multiple_choice,Una schiuma può essere:,"a bassa, media o alta tossicità;","a bassa, media o alta resistenza al calore;","a bassa, media o alta espansione.",C,1,6
+35,multiple_choice,La ventilazione naturale dei locali può essere ottenuta:,con le testine sprinkler;,con i ventilatori;,con le finestre.,C,2,6
+36,multiple_choice,La resistenza a fuoco di un elemento strutturale in acciaio si può migliorare:,rivestendolo con cartone pressato;,rivestendolo con vernici intumescenti;,rivestendolo con polistirolo espanso.,B,2,6
+37,multiple_choice,In un compartimento di classe 120 di resistenza a fuoco una porta deve avere resistenza a fuoco pari a:,la metà di quella della struttura attraversata;,il doppio di quella della struttura attraversata;,uguale a quella della struttura attraversata.,C,2,6
+38,multiple_choice,La compartimentazione di un edificio mediante muri e solai tagliafuoco viene detta:,a blocchi;,a tenuta stagna;,orizzontale e verticale.,C,2,6
+39,multiple_choice,Un ambiente chiuso e limitato può essere inertizzato utilizzando:,ossigeno;,anidride carbonica;,azoto,C,2,7
+40,multiple_choice,In un ambiente con presenza di gas o vapori più pesanti dell'aria le aperture di ventilazione devono essere disposte:,sul tetto;,a filo pavimento;,a filo soffitto.,B,2,7
+41,multiple_choice,Una delle procedure standard contenute nel Piano di Emergenza deve riguardare:,lo spegnimento dell'incendio generalizzato;,la chiamata dei Vigili del Fuoco;,la decontaminazione dell'ambiente.,B,3,7
+42,multiple_choice,Il comportamento che tutti i dipendenti di una attività a rischio devono seguire in caso di allarme è:,mantenere la calma ed attenersi a quanto stabilito dal piano di emergenza;,non uscire dall'edificio fino a quando non si mette sotto controllo l'incendio;,non uscire dall'edificio fino a quando non arrivano i Vigili del Fuoco.,A,3,7
+43,multiple_choice,Durante la chiamata ai servizi di soccorso si devono fornire le seguenti informazioni:,soltanto il numero di feriti coinvolti;,soltanto il numero di dipendenti dell'azienda;,"l'indirizzo, il numero di telefono, il tipo di emergenza in corso, il reparto coinvolto, le persone coinvolte, lo stadio dell'evento e il percorso da seguire per raggiungere il luogo dell'emergenza.",C,3,7
+44,multiple_choice,L'ordine di evacuazione di un edificio può essere dato:,da chiunque avvista una situazione di pericolo;,soltanto dai Vigili del Fuoco;,dal responsabile della struttura dopo avere valutato l'esistenza dell'effettivo pericolo.,C,3,7
+45,multiple_choice,Gli elementi che caratterizzano la resistenza a fuoco di una porta tagliafuoco sono:,"stabilità, tenuta, isolamento termico;","stabilità, spessore, isolamento termico;","stabilità, spessore, reazione al fuoco.",A,2,8
+46,multiple_choice,Le vie di esodo sono una misura di:,protezione attiva;,prevenzione;,protezione passiva.,C,2,8
+47,multiple_choice,L'impianto di rilevazione automatica ha lo scopo di:,controllare le varie fasi dell'incendio;,prevenire l'incendio;,rivelare precocemente l'incendio.,C,2,8
+48,multiple_choice,Gli i mpianti sprinkler a diluvio sono dotati di:,testine erogatrici con elemento termosensibile (ampollina in vetro con liquido colorato);,testine rotanti;,testine erogatrici sempre aperte.,C,2,8
+49,multiple_choice,Durante l'uso di un estintore è preferibile indirizzare l'agente estinguente:,sempre mello stesso punto;,muovendo l'estintore a ventaglio;,muovendo l'estintore dall'alto verso il basso.,B,3,8
+50,multiple_choice,Il migliore agente estinguente utilizzabile per un incendio di liquidi infiammabili è:,l'acqua nebulizzata;,la schiuma;,l'anidride carbonica.,B,1,8
+51,multiple_choice,Gli idranti esterni sono di colore:,rosso;,scelto dalla ditta fornitrice;,scelto dal datore di lavoro.,A,2,8
+52,multiple_choice,Durante lo stendimento di una tubazione il raccordo maschio va sempre portato:,in direzione dell'incendio;,in direzione della risorsa idrica;,come capita.,A,4,8
+53,multiple_choice,L'acqua come agente estinguente è consigliata per incendi di:,sostanze quali sodio e potassio;,combustibili solidi;,apparecchiature elettriche in tensione.,B,1,8
+54,multiple_choice,L'ogiva delle bombole contenenti ossigeno è colorata in:,bianco;,nero;,arancione.,A,1,9
+55,multiple_choice,La schiuma è un materiale:,ossidante;,combustibile;,estinguente.,C,1,9
+56,multiple_choice,La sabbia è una sostanza la cui principale azione estinguente è:,il raffreddamento;,il soffocamento;,l'azione chimica.,B,1,9
+57,multiple_choice,L'autonomia di un impianto di illuminazione di emergenza deve essere non inferiore a:,24 ore;,10 min;,1 - 2 ore,C,2,9
+58,multiple_choice,Una bassa temperatura di infiammabilità indica che una sostanza:,emette fumi;,reagisce con le altre sostanze;,è facilmente infiammabile in presenza di innesco.,C,1,9
+59,multiple_choice,La maschera a filtro si può usare in ambiente con presenza di ossigenonon inferiore:,al 6%;,al 12%;,al 17%.,C,4,9
+60,multiple_choice,Gli autorespiratori a ciclo aperto dispongono di bombole contenenti:,ossigeno puro;,aria compressa;,aria ed ossigeno.,B,4,9
+1,true_false,"Il GPL è un gas avente densità rispetto all’aria inferiore a 0,8.",Vero,Falso,,F,1,10
+2,true_false,I gas non possiedono forma e volume proprio ma assumono quelli del recipiente che li contiene.,Vero,Falso,,V,1,10
+3,true_false,"I gas in funzione delle modalità di stoccaggio possono essere classificati come segue: gas compressi, gas liquefatti, gas refrigerati, gas disciolti.",Vero,Falso,,V,1,10
+4,true_false,Un gas più pesante dell'aria quando liberato dal proprio contenitore tende a stratificare ed a permanere nella parte bassa dell’ambiente ovvero a penetrare in cunicoli o aperture praticate a livello del piano di calpestio.,Vero,Falso,,V,1,10
+5,true_false,"Ai fini della loro pratica utilizzazione i gas sono sempre conservati in contenitori che ne impediscono la fuoriuscita, sino al momento della loro utilizzazione.",Vero,Falso,,V,1,10
+6,true_false,A parità di volume del recipiente un gas liquefatto può essere conservato in quantità notevolmente superiore che se soltanto compresso.,Vero,Falso,,V,1,10
+7,true_false,"Il metano è un gas leggero, cioè avente densità rispetto all’aria inferiore a 0,8 e, quando liberato in ambiente chiuso, tende a stratificare verso l’alto.",Vero,Falso,,V,1,10
+8,true_false,"In funzione della loro densità rispetto all'aria i gas possono essere classificati come segue: gas leggero, gas pesante.",Vero,Falso,,V,1,10
+9,true_false,Per bruciare in presenza d’innesco un liquido infiammabile deve trovarsi a una temperatura superiore alla sua temperatura di infiammabilità.,Vero,Falso,,V,1,10
+10,true_false,Nei liquidi infiammabili la combustione avviene quando tra il pelo libero del liquido e l'atmosfera che lo sovrasta i vapori del liquido miscelati con l’ossigeno dell’aria si trovano in concentrazioni comprese nel campo d'infiammabilità.,Vero,Falso,,V,1,10
+11,true_false,I liquidi di categoria A sono quelli che hanno una temperatura di infiammabilità inferiore a 21°C.,Vero,Falso,,V,1,10
+12,true_false,In un liquido infiammabile tanto più è bassa la temperatura d’infiammabilità tanto prima si ha la possibilità che si formino vapori in quantità tale da essere incendiati.,Vero,Falso,,V,1,10
+13,true_false,I liquidi infiammabili di categoria C sono quelli che hanno una temperatura d’infiammabilità compresa tra 21°C e 65°C.,Vero,Falso,,F,1,10
+14,true_false,"I liquidi infiammabili si dividono in tre categorie: A, B e C.",Vero,Falso,,V,1,10
+15,true_false,La combustione delle sostanze solide è influenzata dalla pezzatura e forma del materiale.,Vero,Falso,,V,1,10
+16,true_false,"Il legno, materia solida combustibile per eccellenza, può bruciare con fiamma più o meno viva od addirittura senza fiamma o carbonizzare a seconda delle condizioni in cui avviene la combustione.",Vero,Falso,,V,1,10
+17,true_false,I materiali combustibili solidi compatti se in pezzatura sufficientemente grande si accendono facilmente anche a temperature basse.,Vero,Falso,,F,1,10
+18,true_false,Un elemento che influenza la combustione dei solidi è la quantità di umidità in essi contenuta.,Vero,Falso,,V,1,10
+19,true_false,"Il legno allo stato di segatura è estremamente pericoloso e, allorchè disperso in aria, può addirittura dar luogo ad esplosioni.",Vero,Falso,,V,1,10
+20,true_false,Il processo di combustione delle sostanze solide porta alla formazione di braci che sono costituite dai prodotti della combustione dei residui carboniosi della combustione stessa.,Vero,Falso,,V,1,10
+21,true_false,Il grado di porosità del materiale non è uno dei parametri che influenza la combustione delle sostanze solide.,Vero,Falso,,F,1,10
+22,true_false,Tanto più un pezzo di legno è piccolo tanto più facilmente può essere portato alla temperatura di accensione con sorgenti di calore di piccola energia.,Vero,Falso,,V,1,10
+23,true_false,Tra i parametri che influenzano la combustione delle sostanze solide detenute all'aperto c’è anche la condizione meteorologica atmosferica.,Vero,Falso,,V,1,10
+24,true_false,"Il fosgene (COCl2) è un gas tossico che si può sviluppare durante la combustione di materiali che contengono il cloro, come per esempio alcune materie plastiche.",Vero,Falso,,V,1,10
+25,true_false,"I principali effetti dell’incendio sull’uomo sono: insufficienza di ossigeno, azione tossica dei fumi, riduzione della visibilità, azione termica.",Vero,Falso,,V,1,10
+26,true_false,L’ossido di carbonio (CO) sviluppato negli incendi risulta pericoloso perchè tossico del sangue .,Vero,Falso,,V,1,10
+27,true_false,"Il calore è dannoso per l’uomo potendo causare la disidratazione dei tessuti, difficoltà o blocco della respirazione e scottature.",Vero,Falso,,V,1,10
+28,true_false,Le misure di prevenzione hanno come obiettivo la riduzione del rischio.,Vero,Falso,,V,1,11
+29,true_false,Gli ambienti in cui sono previste lavorazioni con fiamme libere non occorre che siano accuratamente controllati.,Vero,Falso,,F,1,11
+30,true_false,"I condotti di aspirazione di cucine, forni, seghe, molatrici, devono essere tenuti puliti con frequenza adeguata per evitare l’accumulo di grassi o polveri.",Vero,Falso,,V,1,11
+31,true_false,Le prese di corrente multiple devono essere sovraccaricate per evitare surriscaldamenti degli impianti.,Vero,Falso,,F,1,11
+32,true_false,I portacenere devono essere svuotati in recipienti costituiti da materiali facilmente combustibili ed il loro contenuto deve essere accumulato con altri rifiuti.,Vero,Falso,,F,1,11
+33,true_false,"I rifiuti non devono essere depositati, neanche in via temporanea, lungo le vie di esodo o dove possono entrare in contatto con sorgenti d’ignizione.",Vero,Falso,,V,1,11
+34,true_false,Il personale che manipola sostanze infiammabili o chimiche pericolose deve essere adeguatamente addestrato sulle circostanze che possono incrementare il rischio d’incendio.,Vero,Falso,,V,1,11
+35,true_false,"Le aree del luogo di lavoro che normalmente non sono frequentate da personale ed ogni area dove un incendio potrebbe svilupparsi senza preavviso, devono essere tenute libere da materiali combustibili non essenziali.",Vero,Falso,,V,1,11
+36,true_false,I materiali combustibili possono essere depositati nelle vicinanze di luoghi dove si effettuano lavori di saldatura o di taglio alla fiamma.,Vero,Falso,,F,1,11
+37,true_false,Realizzando gli impianti elettrici a regola d’arte si consegue lo scopo di ridurre le possibilità d’incendio.,Vero,Falso,,V,1,11
+38,true_false,"La messa a terra di impianti, serbatoi ed altre strutture impedisce che su tali apparecchiature possa verificarsi l’accumulo di cariche elettrostatiche prodottesi per motivi di svariata natura.",Vero,Falso,,V,1,11
+39,true_false,La ventilazione naturale od artificiale di un ambiente dove possono accumularsi gas o vapori infiammabili facilita l'insorgere di un incendio.,Vero,Falso,,F,2,11
+40,true_false,"L’adozione di pavimenti ed attrezzi antiscintilla risulta indispensabile qualora negli ambienti di lavoro venga prevista la presenza di gas, polveri o vapori infiammabili.",Vero,Falso,,V,1,11
+41,true_false,Al fine di prevenire un incendio gli impianti di distribuzione di sostanze infiammabili vengono dotati di dispositivi di sicurezza di vario genere.,Vero,Falso,,V,1,11
+42,true_false,"La segnaletica di sicurezza, riferita in particolare ai rischi presenti nell’ambiente di lavoro, è una delle misure di protezione .",Vero,Falso,,V,2,11
+43,true_false,Le misure di prevenzione incendi sono finalizzate alla riduzione della probabilità di accadimento di un incendio.,Vero,Falso,,V,1,11
+44,true_false,La temperatura d’infiammabilità è la temperatura minima alla quale i liquidi combustibili emettono vapori in quantità tali da incendiarsi in caso d’innesco.,Vero,Falso,,V,1,11
+45,true_false,Durante il flash-over la temperatura dell'ambiente aumenta velocemente.,Vero,Falso,,V,1,11
+46,true_false,"Viene indicata come ""fase di incendio generalizzato"" quella situazione in cui il materiale partecipa nella sua totalità alla combustione.",Vero,Falso,,V,1,11
+47,true_false,L’esplosione è il risultato di una rapida espansione di gas dovuta ad una reazione chimica di combustione.,Vero,Falso,,V,1,11
+48,true_false,La temperatura di accensione o di autoaccensione è la temperatura alla quale la miscela combustibili-comburente inizia a bruciare spontaneamente in modo continuo senza ulteriore apporto di calore o di energia dall’esterno.,Vero,Falso,,V,1,11
+49,true_false,Il limite inferiore di infiammabilità è la più bassa concentrazione in volume di vapore della miscela al di sotto della quale non si ha accensione in presenza d’innesco per carenza di combustibile.,Vero,Falso,,V,1,11
+50,true_false,"I limiti di infiammabilità individuano il campo di infiammabilità all’interno del quale si ha, in caso d’innesco, l’accensione e la propagazione della fiamma nella miscela.",Vero,Falso,,V,1,11
+51,true_false,L’aria teorica di combustione è la quantità d’aria necessaria per raggiungere la combustione completa di tutti i materiali combustibili.,Vero,Falso,,V,1,11
+52,true_false,"Nell’evoluzione dell’incendio si possono individuare quattro fasi caratteristiche: fase d’ignizione, fase di propagazione, incendio generalizzato, estinzione e raffreddamento.",Vero,Falso,,V,1,11
+53,true_false,La fase di propagazione di un incendio è caratterizzata anche dalla riduzione della visibilità a causa dei fumi della combustione.,Vero,Falso,,V,1,11
+54,true_false,"Per ottenere lo spegnimento dell’incendio si deve ricorrere a uno o più dei seguenti sistemi: esaurimento del combustibile, soffocamento, raffreddamento.",Vero,Falso,,V,1,11
+55,true_false,"Per ciò che riguarda la sostanza comburente, un incendio, nella quasi totalità dei casi, viene alimentato dall’ossigeno naturalmente contenuto nell’aria.",Vero,Falso,,V,1,12
+56,true_false,"Si definisce come soffocamento, ai fini dello spegnimento dell’incendio, l’allontanamento o la separazione della sostanza combustibile dal focolaio d’incendio.",Vero,Falso,,F,1,12
+57,true_false,"Per lo spegnimento di un incendio normalmente si utilizza una combinazione delle operazioni di esaurimento del combustibile, di soffocamento e di raffreddamento.",Vero,Falso,,V,1,12
+58,true_false,"Si definisce come raffreddamento, ai fini dello spegnimento di un incendio, la sottrazione di calore fino ad ottenere una temperatura inferiore a quella necessaria al mantenimento della combustione.",Vero,Falso,,V,1,12
+59,true_false,"Le condizioni necessarie per avere una combustione sono: presenza del combustibile, presenza del comburente e presenza di una sorgente di calore.",Vero,Falso,,V,1,12
+60,true_false,La combustione può avvenire anche senza sviluppo di fiamme superficiali.,Vero,Falso,,V,1,12
+61,true_false,La separazione del comburente dal combustibile o la riduzione della concentrazione di comburente in aria viene definita come soffocamento ai fini dello spegnimento di un incendio.,Vero,Falso,,V,1,12
+62,true_false,"A seguito dell'incendio si sviluppano gas di combustione, fiamme, fumo e calore.",Vero,Falso,,V,1,12
+63,true_false,L’ossido di carbonio (CO) è un gas tossico.,Vero,Falso,,V,1,12
+64,true_false,I gas di combustione sono quei prodotti della combustione che rimangono allo stato gassoso anche quando raggiungono raffreddandosi la temperatura ambiente di riferimento di 15°C.,Vero,Falso,,V,1,12
+65,true_false,"La produzione dei gas di combustione dipende dal tipo di combustibile, dalla percentuale di ossigeno presente e dalla temperatura raggiunta nell’incendio.",Vero,Falso,,V,1,12
+66,true_false,Il calore non è la causa principale della propagazione degli incendi.,Vero,Falso,,F,1,12
+67,true_false,"Le misure ""di protezione"" servono a ridurre le conseguenze dell’incendio.",Vero,Falso,,V,2,12
+68,true_false,I presidi antincendio sono degli strumenti di protezione attiva.,Vero,Falso,,V,2,12
+69,true_false,Le misure di protezione passiva vengono studiate in fase di progetto.,Vero,Falso,,V,2,12
+70,true_false,La rete idrica antincendio è un impianto che rientra nelle misure di protezione attiva.,Vero,Falso,,V,2,12
+71,true_false,La progettazione degli impianti tecnici di protezione attiva comprende l’addestramento delle squadre antincendio.,Vero,Falso,,F,2,12
+72,true_false,La protezione passiva è l’insieme delle misure di protezione che non richiedono l’azione di un uomo o l’azionamento di un impianto.,Vero,Falso,,V,2,12
+73,true_false,"Le misure di protezione attiva sono quelle finalizzate alla precoce rilevazione dell’incendio, alla segnalazione e all’azione di spegnimento dello stesso.",Vero,Falso,,V,2,12
+74,true_false,La protezione attiva è l’insieme delle misure che non richiedono l’azione di un uomo o l’azionamento di un impianto.,Vero,Falso,,F,2,12
+75,true_false,Le misure di protezione passiva sono quelle che hanno come obiettivo la limitazione degli effetti dell’incendio .,Vero,Falso,,V,2,12
+76,true_false,Maggiore è il carico d’incendio maggiori saranno le conseguenze dell'incendio.,Vero,Falso,,V,2,12
+77,true_false,L’ordine e la pulizia riducono la probabilità dell’insorgenza dell’incendio.,Vero,Falso,,V,1,12
+78,true_false,"In caso d’incendio, se l’azienda è dotata di una squadra di pronto intervento interna non serve chiamare i VVF.",Vero,Falso,,F,3,12
+79,true_false,Il rispetto di procedure operative dettagliate sull’ambiente di lavoro riduce il rischio di infortunio e migliora la gestione dell’emergenza.,Vero,Falso,,V,3,12
+80,true_false,Gli interventi di manutenzione su impianti e macchine sono misure di prevenzione incendi.,Vero,Falso,,V,1,12
+81,true_false,Le disposizioni sulla sicurezza sono facoltative.,Vero,Falso,,F,3,12
+82,true_false,In caso d’incendio è utile evacuare immediatamente il fumo ed il calore dal locale.,Vero,Falso,,V,3,12
+83,true_false,In caso d’incendio si può utilizzare qualsiasi tipo di estintore.,Vero,Falso,,F,2,12
+84,true_false,Per ogni dispositivo di sicurezza la verifica della funzionalità deve essere effettuata ogni sei mesi.,Vero,Falso,,F,1,12
+85,true_false,Sull’incendio di un serbatoio di benzina bisogna utilizzare la schiuma.,Vero,Falso,,V,1,12
+86,true_false,"Il centralino deve disporre di tutti i numeri telefonici d’emergenza unitamente ai recapiti dei dirigenti, capi squadra, lavoratori, etc.",Vero,Falso,,V,3,12
+87,true_false,L’attività di informazione e formazione deve essere il più capillare possibile a tutti i livelli funzionali aziendali.,Vero,Falso,,V,3,13
+88,true_false,La combustione è una reazione chimica che produce anche gas.,Vero,Falso,,V,1,13
+89,true_false,Un incendio può essere spento per raffreddamento .,Vero,Falso,,V,1,13
+90,true_false,L’incendio di classe B è un incendio di metalli combustibili.,Vero,Falso,,F,1,13
+91,true_false,L’attrito è una sorgente di innesco.,Vero,Falso,,V,1,13
+92,true_false,La temperatura di infiammabilità è il valore più elevato di temperatura che è possibile raggiungere in un liquido infiammabile.,Vero,Falso,,F,1,13
+93,true_false,Il metano è un gas più pesante dell'aria..,Vero,Falso,,F,1,13
+94,true_false,Il CO è un gas inodore e incolore.,Vero,Falso,,V,1,13
+95,true_false,La CO2 è un gas tossico e non asfissiante.,Vero,Falso,,F,1,13
+96,true_false,La realizzazione degli impianti elettrici a regola d’arte è una misura di prevenzione.,Vero,Falso,,V,1,13
+97,true_false,L’informazione e la formazione dei lavoratori è una misura di prevenzione..,Vero,Falso,,V,3,13
+98,true_false,Gli estintori e gli idranti sono misure di protezione attiva.,Vero,Falso,,V,2,13
+99,true_false,L’illuminazione di sicurezza è una misura di protezione passiva.,Vero,Falso,,F,2,13
+100,true_false,Bisogna sempre tentare lo spegnimento di un incendio con i mezzi portatili. .,Vero,Falso,,F,3,13
+101,true_false,L’addestramento del personale è una componente importante della pianificazione di emergenza.,Vero,Falso,,V,3,13
+102,true_false,Dopo l’utilizzo di un estintore a CO2 è necessario areare il locale.,Vero,Falso,,V,2,13
+103,true_false,La squadra antincendio aziendale deve essere a conoscenza dei luoghi a rischio specifico presenti.,Vero,Falso,,V,3,13
+104,true_false,I vapori di benzina sono definiti comburenti.,Vero,Falso,,F,1,13
+105,true_false,Il soffocamento è la sottrazione di calore fino ad ottenere una temperatura inferiore a quella necessaria a mantenere la combustione.,Vero,Falso,,F,1,13
+106,true_false,La schiuma non è una sostanza estinguente.,Vero,Falso,,F,1,13
+107,true_false,La CO2 è un gas di combustione.,Vero,Falso,,V,1,13
+108,true_false,Il fosgene è un gas a bassa tossicità.,Vero,Falso,,F,1,13
+109,true_false,La verifica degli estintori viene fatta ogni 12 mesi.,Vero,Falso,,F,2,13
+110,true_false,Gli estintori e gli idranti non sono misure di protezione attiva.,Vero,Falso,,F,2,13
+111,true_false,La compartimentazione è una misura di protezione passiva.,Vero,Falso,,V,2,13
+112,true_false,"La dicitura REI 60 su di un elemento indica che quell’elemento conserva la stabilità, la tenuta e l’isolamento termico per almento 60 minuti.",Vero,Falso,,V,2,13
+113,true_false,La reazione al fuoco di un matriale rappresenta il suo grado di partecipazione al fuoco.,Vero,Falso,,V,2,13
+114,true_false,La CO2 che fuoriesce da un estintore può provocare ustioni da freddo.,Vero,Falso,,V,2,13
+115,true_false,Uno degli obiettivi di un piano di emergenza è consentire l’evacuazione delle persone.,Vero,Falso,,V,3,13
+116,true_false,"Un buon piano di emergenza è l’insieme di poche, semplici ed essenziali azioni comportamentali.",Vero,Falso,,V,3,13
+117,true_false,Per estinguere un incendio con un estintore è opportuno indirizzare il getto di estinguente alla sommità della fiamma .,Vero,Falso,,F,4,13
+118,true_false,In un incendio di gas da una tubazione è opportuno intercettarne la perdita piuttosto che tentare lo spegnimento.,Vero,Falso,,V,3,13
+119,true_false,Gli impianti idrici antincendio non vanno tenuti privi d’acqua per evitare allagamenti o il congelamento dell’acqua.,Vero,Falso,,V,2,13
+120,true_false,Le squadre antincendio aziendale possono non essere a conoscenza dei luoghi a rischio specifico presenti.,Vero,Falso,,F,3,13
+121,true_false,Le schede di sicurezza delle sostanze pericolose presenti all’interno dell’azienda devono essere tenute a disposizione dei lavoratori.,Vero,Falso,,V,3,13
+122,true_false,Sull’incendio di una pozza di benzina bisogna utilizzare l' acqua a getto pieno.,Vero,Falso,,F,1,13
+123,true_false,I liquidi infiammabili sono classificati in base alla temperatura di infiammabilità nelle categorie A-B-C.,Vero,Falso,,V,1,13
+124,true_false,Le conseguenze dell'incendio vengono ridotte attuando le misure di protezione.,Vero,Falso,,V,1,14
+125,true_false,La verifica degli estintori deve essere fatta ogni 6 mesi.,Vero,Falso,,V,2,14
+126,true_false,Gli idranti sono del tipo UNI 45 E UNI 70.,Vero,Falso,,V,2,14
+127,true_false,Per un efficace intervento un idrante UNI 45 deve avere caratteristiche idrauliche pari almeno a: portata = 120 l/min e pressione = 2 bar al bocchello.,Vero,Falso,,V,2,14
+128,true_false,Un materiale che appartiene alla classe 5 di reazione al fuoco è detto ignifugo.,Vero,Falso,,F,2,14
+129,true_false,Un estintore di classe 21A 89BC non estingue un fuoco di materiale legnoso .,Vero,Falso,,F,2,14
+130,true_false,La rete a naspi è una particolare rete idrica antincendio.,Vero,Falso,,V,2,14
+131,true_false,Un impianto di spegnimento automatico ad acqua a secco è caratterizzato dal fatto che tutto l’impianto è permanentemente riempito di acqua.,Vero,Falso,,F,2,14
+132,true_false,I segnali di salvataggio sono rappresentanti su cartelli aventi lo sfondo di colore verde e le figure di colore bianco.,Vero,Falso,,V,2,14
+133,true_false,"E’ opportuno che nella pianificazione di emergenza siano coinvolti soltanto alcuni lavoratori e cioè i cosiddetti ""freddi e tranquilli"".",Vero,Falso,,F,3,14
+134,true_false,Per l’utilizzo di un idrante UNI 70 è sufficiente un solo operatore.,Vero,Falso,,F,4,14
+135,true_false,Lo spegnimento di un incendio con due operatori deve essere effettuato posizionandosi in modo da formare un angolo di 180°.,Vero,Falso,,F,4,14
+136,true_false,La compartimentazione di un edificio è la suddivisione del suo spazio interno in spazi più piccoli per mezzo di strutture resistenti al fuoco.,Vero,Falso,,V,2,14
+137,true_false,"La resistenza al fuoco può definirsi come l’attitudine di un elemento strutturale a conservare la stabilità, la tenuta e l’isolamento termico.",Vero,Falso,,V,2,14
+138,true_false,"Con il simbolo REI 45 si identifica un elemento costruttivo che deve conservare la stabilità, la tenuta e l’isolamento termico per una temperatura di 45°C.",Vero,Falso,,F,2,14
+139,true_false,"Nella sigla REI il simbolo E identifica la tenuta di un elemento costruttivo, che è l’attitudine dell’elemento a non lasciar passare nè produrre, se sottoposto all’azione del fuoco su un lato, fiamme, vapori o gas caldi sul lato non esposto al fuoco.",Vero,Falso,,V,2,14
+140,true_false,Per una completa ed efficace compartimentazione i muri tagliafuoco è bene che abbiano delle aperture prive di serramenti.,Vero,Falso,,F,2,14
+141,true_false,Si possono trovare in commercio dei serramenti (porte) che hanno una resistenza al fuoco REI predeterminata.,Vero,Falso,,V,2,14
+142,true_false,Il rischio è la probabilità che si verifichino eventi che producono danni.,Vero,Falso,,V,1,14
+143,true_false,La sicurezza è l’attività finalizzata a rendere minimi i rischi.,Vero,Falso,,V,1,14
+144,true_false,La sicurezza antincendio è orientata alla salvaguardia dell’incolumità delle persone ed alla tutela dei beni e dell’ambiente.,Vero,Falso,,V,1,14
+145,true_false,"L’attuazione di tutte le misure per ridurre il rischio mediante la riduzione della sola frequenza di accadimento viene comunemente chiamata ""prevenzione"".",Vero,Falso,,V,1,14
+146,true_false,Il rischio di ogni evento incidentale risulta definito da due fattori: frequenza di accadimento e la gravità delle conseguenze.,Vero,Falso,,V,1,14
+147,true_false,Una possibile causa d’incendio è lasciare le apparecchiature elettriche sotto tensione anche quando non utilizzate.,Vero,Falso,,V,1,14
+148,true_false,"Si parla di autocombustione quando senza alcun apporto dall’esterno (innesco), una sostanza combustibile si accende a seguito di una reazione di ossidazione, inizialmente lenta, con successivo graduale aumento della temperatura.",Vero,Falso,,V,1,14
+149,true_false,"Le possibili modalità d'innesco possono essere suddivise in quattro categorie: accensione diretta, accensione indiretta, attrito, autocombustione.",Vero,Falso,,V,1,14
+150,true_false,Si parla di attrito quando il calore è prodotto dallo sfregamento di due materiali.,Vero,Falso,,V,1,14
+151,true_false,"Si ha l’accensione diretta quando una fiamma, una scintilla o altro materiale incandescente entra in contatto con un materiale combustibile in presenza di ossigeno.",Vero,Falso,,V,1,14
+152,true_false,Gli idrocarburi alogenati sono sostanze combustibili usate nell’industria.,Vero,Falso,,F,1,14
+153,true_false,Uno dei meccanismi di estinzione della polvere chimica è il soffocamento.,Vero,Falso,,V,1,14
+154,true_false,L’uso delle schiume è controindicato sugli incendi di liquidi infiammabili.,Vero,Falso,,F,1,14
+155,true_false,L’uso di impianti di estinzione ad idrocarburi alogenati è vietato nei locali contenenti apparecchiature elettriche.,Vero,Falso,,F,1,14
+156,true_false,La schiuma è un agente estinguente che agisce per soffocamento e raffreddamento.,Vero,Falso,,V,1,15
+157,true_false,"I prodotti della decomposizione delle polveri separano il combustibile dal comburente, raffreddano il combustibile incendiato e inibiscono il processo della combustione.",Vero,Falso,,V,1,15
+158,true_false,L’acqua quale agente estinguente è consigliato per incendi di apparecchiature elettriche.,Vero,Falso,,F,1,15
+159,true_false,L’azione estinguente delle schiume avviene per separazione del combustibile dal comburente e quindi per soffocamento.,Vero,Falso,,V,1,15
+160,true_false,L’utilizzo degli idrocarburi alogenati è stato recentemente limitato da disposizioni legislative emanate per la protezione della fascia di ozono stratosferico.,Vero,Falso,,V,1,15
+161,true_false,Il pericolo è una fonte di possibile danno fisico alle persone.,Vero,Falso,,V,1,15
+162,true_false,I fuochi di classe B sono quelli di materiali solidi.,Vero,Falso,,F,1,15
+163,true_false,I fuochi di classe C sono quelli di gas infiammabili.,Vero,Falso,,V,1,15
+164,true_false,"La distinzione in classi di un incendio avviene tramite un numero: 1, 2, 3 e 4.",Vero,Falso,,F,1,15
+165,true_false,Qualora si intenda evitare di danneggiare il materiale sul quale viene erogata la sostanza estinguente è da preferire l’uso di estintori a polvere rispetto a quello ad anidride carbonica,Vero,Falso,,F,1,15
+166,true_false,Il principale vantaggio dell’uso di un getto d’acqua frazionato rispetto al getto pieno è la maggiore capacità di raffreddamento,Vero,Falso,,V,2,15
+167,true_false,La lancia innestata sulla tubazione serve anche per indirizzare il getto dell’acqua,Vero,Falso,,V,4,15
+168,true_false,Un impianto automatico di estinzione a secco ha le proprie tubazioni riempite di ghiaccio secco,Vero,Falso,,F,2,15
+169,true_false,La lancia serve anche a trasformare l’energia di pressione posseduta dall’acqua in velocità.,Vero,Falso,,V,2,15
+170,true_false,L’autorespiratore viene indossato prima di entrare nella zona a rischio.,Vero,Falso,,V,4,15
+171,true_false,La resistenza al fuoco di un elemento strutturale in acciaio si può migliorare rivestendolo con intonaco di cemento-vermiculite.,Vero,Falso,,V,2,15
+172,true_false,In caso di incendio in edifici civili o industriali è vietato usare i normali ascensori.,Vero,Falso,,V,3,15
+173,true_false,La combustione avviene ogni qualvolta si ha contatto tra un combustibile e un comburente.,Vero,Falso,,F,1,15
+174,true_false,La bassa temperatura di infiammabilità aumenta la pericolosità di un liquido infiammabile.,Vero,Falso,,V,1,15
+175,true_false,La temperatura di infiammabilità è la massima temperatura che si può raggiungere durante la combustione.,Vero,Falso,,F,1,15
+176,true_false,La resistenza al fuoco di una struttura si esprime in minuti.,Vero,Falso,,V,2,15
+177,true_false,Le strutture che presentano la migliore resistenza al fuoco sono quelle realizzate in acciaio.,Vero,Falso,,F,2,15
+178,true_false,Fra i principali provvedimenti di prevenzione incendi vi è quello di evitare l’uso di fiamme libere.,Vero,Falso,,V,1,15
+179,true_false,Il controllo dei rivelatori di fumo deve essere annotato su apposito registro.,Vero,Falso,,V,2,15
+180,true_false,In assenza del comburente è possibile che avvenga una combustione.,Vero,Falso,,F,1,15
+181,true_false,La classe d’incendio del tipo A corrisponde al combustibile solido.,Vero,Falso,,V,1,15
+182,true_false,I getti d’acqua sono efficaci quando non sono diretti contro le fiamme ma contro le sostanze combustibili da cui le fiamme si sprigionano.,Vero,Falso,,V,4,15
+183,true_false,Gli idrocarburi alogenati sono estinguenti che agiscono principalmente per inibizione della combustione.,Vero,Falso,,V,1,15
+184,true_false,Gli incendi di classe E vengono spenti con idrocarburi alogenati.,Vero,Falso,,V,1,15
+185,true_false,I combustibili possono presentarsi sia allo stato solido che liquido che gassoso.,Vero,Falso,,V,1,15
+186,true_false,La prevenzione incendi comprende misure tendenti a ridurre la probabilità dell’insorgere di un incendio e misure tendenti a limitarne le conseguenze.,Vero,Falso,,V,1,15
+187,true_false,"Una miscela combustibile-comburente, allo stato gassoso, è sempre infiammabile, indipendentemente dalla percentuale di combustibile presente nella miscela stessa.",Vero,Falso,,F,1,15
+188,true_false,L’uso della schiuma è controindicato negli incendi di classe C D E .,Vero,Falso,,V,1,15
+189,true_false,Il raffreddamento rappresenta l’unica azione estinguente possibile in caso di incendio.,Vero,Falso,,F,1,16
+190,true_false,In caso di incendio in edifici civili o industriali è fatto divieto assoluto di usare le scale esterne.,Vero,Falso,,F,3,16
+191,true_false,L’estintore è un mezzo di primo intervento adatto allo spegnimento dei principi d’incendio.,Vero,Falso,,V,2,16
+192,true_false,L’agente estinguente contenuto in un estintore fuoriesce per l'azione della pressione interna o di un propellente.,Vero,Falso,,V,2,16
+193,true_false,Un estintore portatile può pesare Kg 30 .,Vero,Falso,,F,2,16
+194,true_false,"Esistono estintori a polvere, ad acqua, ad anidride carbonica, ad idrocarburi alogenati.",Vero,Falso,,V,2,16
+195,true_false,Sugli estintori è installata una valvola di sicurezza.,Vero,Falso,,V,2,16
+196,true_false,Sull’etichettatura dell’estintore è indicato il tipo di focolare per il quale può essere utilizzato.,Vero,Falso,,V,2,16
+197,true_false,Gli estintori possono essere installati a 2 m di altezza dal pavimento.,Vero,Falso,,F,2,16
+198,true_false,È corretto aprire l’acqua prima che sia stata srotolata la manichetta.,Vero,Falso,,F,4,16
+199,true_false,"Sono misure di protezione passiva le luci di emergenza, gli idranti, e gli evacuatori di fumo.",Vero,Falso,,F,2,16
+200,true_false,Sono misure di protezione attiva quelle che hanno bisogno per attivarsi di energia e/o dell’intervento dell’uomo.,Vero,Falso,,V,2,16
+201,true_false,Una combustione di vapori infiammabili può propagarsi a velocità elevata causando una esplosione.,Vero,Falso,,V,1,16
+202,true_false,"Perché si verifichi una combustione è necessaria la presenza di un combustile, di ossigeno (aria) e di una sorgente di ignizione.",Vero,Falso,,V,1,16
+203,true_false,Gli idrocarburi alogenati sono adatti per estinguere un incendio di cataste di legna all’aperto.,Vero,Falso,,F,1,16
+204,true_false,La CO2 estingue per soffocamento e raffreddamento.,Vero,Falso,,V,1,16
+205,true_false,Per realizzare una compartimentazione si possono usare elementi resistenti al fuoco.,Vero,Falso,,V,2,16
+206,true_false,Un impianto automatico di estinzione incendi ad acqua frazionata è un valido impianto di protezione nel caso di incendi di classe A.,Vero,Falso,,V,2,16
+207,true_false,I fuochi di gas sono di classe G e si estinguono con schiuma.,Vero,Falso,,F,1,16
+208,true_false,"Il calore si trasmette per conduzione, convezione e irraggiamento.",Vero,Falso,,V,1,16
+209,true_false,Gli ugelli degli impianti a pioggia (sprinkler) si rompono e lasciano uscire l’acqua quando viene raggiunta una certa temperatura.,Vero,Falso,,V,2,16
+210,true_false,Gli idrocarburi alogenati se riscaldati possono sviluppare sostanze tossiche.,Vero,Falso,,V,1,16
+211,true_false,In assenza del comburente è possibile che avvenga una combustione.,Vero,Falso,,F,1,16
+212,true_false,Il controllo degli evacuatori di fumo e calore deve essere annotato su un apposito registro.,Vero,Falso,,V,2,16
+213,true_false,Negli estintori il gas inerte propellente può essere l’aria.,Vero,Falso,,F,2,16
+214,true_false,I sistemi di protezione contro l’incendio possono essere attivi o passivi.,Vero,Falso,,V,2,16
+215,true_false,Al di sopra del limite superiore di infiammabilità la combustione è possibile.,Vero,Falso,,F,1,16
+216,true_false,Un estintore ad anidride carbonica è efficace all’aperto in presenza di forte ventilazione.,Vero,Falso,,F,1,16
+217,true_false,Il metano essendo più leggero dell’aria si disperde verso l’alto.,Vero,Falso,,V,1,16
+218,true_false,Un impianto di rilevazione incendi può essere collegato ad un impianto di spegnimento automatico.,Vero,Falso,,V,2,16
+219,true_false,Il rilevatore di fumo a ionizzazione è sensibile al calore.,Vero,Falso,,F,2,16
+220,true_false,Alcuni rilevatori di incendio sono sensibili al calore emanato dal fuoco.,Vero,Falso,,V,2,16
+221,true_false,Un combustibile a temperatura superiore a quella di accensione brucia se a contatto con aria.,Vero,Falso,,V,1,16
+222,true_false,"La manutenzione periodica è prevista solo per gli estintori . Per idranti, luci di emergenza, rivelatori di fumo basta un controllo una tantum senza particolari scadenze.",Vero,Falso,,F,2,16
+223,true_false,L’acqua è adatta ad estinguere combustibili di classe A.,Vero,Falso,,V,1,17
+224,true_false,Per individuare una perdita da una bombola di gas infiammabile si usa una miscela di acqua saponata.,Vero,Falso,,V,1,17
+225,true_false,La schiuma è idonea a spegnere incendi di classe B.,Vero,Falso,,V,1,17
+226,true_false,Al di sopra della temperatura di autoaccensione è necessaria una scintilla per dare inizio alla combustione.,Vero,Falso,,F,1,17
+227,true_false,Il comburente più comune è l’idrogeno.,Vero,Falso,,F,1,17
+228,true_false,"Per l’evacuazione celere di un edificio civile o industriale, in caso di incendio la squadra indirizzerà le persone verso gli ascensori.",Vero,Falso,,F,3,17
+229,true_false,Gli estintori a polvere non hanno bisogno di un sistema di pressurizzazione.,Vero,Falso,,F,2,17
+230,true_false,Il CO è pericoloso perché fortemente irritante.,Vero,Falso,,F,1,17
+231,true_false,Sono misure di protezione passiva quelle che hanno bisogno per attivarsi di energia e/o dell’intervento umano.,Vero,Falso,,F,1,17
+232,true_false,Gli idrocarburi alogenati non sono adatti per estinguere un incendio di cataste di legna all’aperto.,Vero,Falso,,V,1,17
+233,true_false,L'incendio di un trasformatore ad olio sotto tensione è opportuno estinguerlo con la schiuma.,Vero,Falso,,F,1,17
+234,true_false,Un impianto di spegnimento a diluvio prevede l’allagamento completo con almeno 10 cm d’acqua del locale protetto.,Vero,Falso,,F,2,17
+235,true_false,Le polveri antincendio sono un miscuglio di talco e polvere di ferro.,Vero,Falso,,F,1,17
+236,true_false,Fra i composti delle polveri vi possono essere solfato di ammonio e bicarbonato di sodio.,Vero,Falso,,V,1,17
+237,true_false,Per spegnere un incendio di apparecchiature elettriche sotto tensione il mezzo più idoneo è l’acqua.,Vero,Falso,,F,1,17
+238,true_false,Un impianto automatico fisso di estinzione serve esclusivamente a dare l’allarme.,Vero,Falso,,F,2,17
+239,true_false,Il maniglione antipanico serve a bloccare un’uscita di sicurezza.,Vero,Falso,,F,2,17
+240,true_false,La classe d’incendio del tipo A corrisponde al combustibile solido.,Vero,Falso,,V,1,17
+241,true_false,Gli idranti stradali sono derivati dall’acquedotto.,Vero,Falso,,V,2,17
+242,true_false,È possibile depositare temporaneamente materiale sul percorso di una via d’esodo.,Vero,Falso,,F,2,17
+243,true_false,Il vapore acqueo è uno dei prodotti di una combustione completa.,Vero,Falso,,V,1,17
+244,true_false,L’incendio è una reazione chimica.,Vero,Falso,,V,1,17
+245,true_false,"Perchè avvenga un incendio devono esserci contemporaneamente i seguenti elementi: il comburente, il combustibile e un opportuna temperatura.",Vero,Falso,,V,1,17
+246,true_false,Il combustibile è una sostanza in grado di bruciare.,Vero,Falso,,V,1,17
+247,true_false,Il combustibile è sempre solido.,Vero,Falso,,F,1,17
+248,true_false,"Un combustibile può essere solido, liquido, o gassoso.",Vero,Falso,,V,1,17
+249,true_false,Un combustibile può essere esclusivamente gassoso.,Vero,Falso,,F,1,17
+250,true_false,Un combustibile può essere soltanto solido o liquido.,Vero,Falso,,F,1,17
+251,true_false,Il combustibile solido prima di ardere deve essere riscaldato fino a diventare di colore rosso.,Vero,Falso,,F,1,17
+252,true_false,"Il combustibile solido prima di ardere deve distillare, per effetto del calore, vapori infiammabili.",Vero,Falso,,V,1,17
+253,true_false,Il combustibile solido prima di ardere deve essere ridotto a piccoli pezzi.,Vero,Falso,,F,1,17
+254,true_false,Il comburente è la sostanza che permette al combustibile di bruciare.,Vero,Falso,,V,1,17
+255,true_false,Gli elementi che costituiscono il triangolo del fuoco sono: il combustibile e la temperatura.,Vero,Falso,,F,1,17
+256,true_false,"Gli elementi che costituiscono il triangolo del fuoco sono: il combustibile, il comburente e la temperatura.",Vero,Falso,,V,1,17
+257,true_false,Per l’estinzione degli incendi si adotta il seguente principio: spegnere sempre con acqua o sabbia.,Vero,Falso,,F,1,17
+258,true_false,Per l’estinzione degli incendi si adotta il seguente principio: attendere che le fiamme si abbassino e usare l'acqua.,Vero,Falso,,F,1,17
+259,true_false,"Le sostanze comunemente utilizzate per spegnere un incendio sono: acqua, sabbia, polvere chimica, anidride carbonica(CO2), schiuma, idrocarburi alogenati.",Vero,Falso,,V,1,18
+260,true_false,L’acqua può essere utilizzata per spegnere qualsiasi tipo d’incendio.,Vero,Falso,,F,1,18
+261,true_false,L’acqua non deve essere utilizzata per spegnere incendi che interessano apparecchiature elettriche in tensione.,Vero,Falso,,V,1,18
+262,true_false,L’acqua è efficace soprattutto su fuochi di classe A (materiale solido combustibile).,Vero,Falso,,V,1,18
+263,true_false,Alcune polveri estinguenti sono efficaci su tutti i tipi di fuochi,Vero,Falso,,V,1,18
+264,true_false,Le polveri estinguenti non sono irritanti per le vie respiratorie.,Vero,Falso,,F,1,18
+265,true_false,Le polveri estinguenti non danneggiano le apparecchiature delicate.,Vero,Falso,,F,1,18
+266,true_false,L’anidride carbonica (CO2) è un gas che esce dalla bombola a temperatura ambiente.,Vero,Falso,,F,2,18
+267,true_false,L’anidride carbonica (CO2) è efficace su fuochi che interessano le apparecchiature elettriche,Vero,Falso,,V,1,18
+268,true_false,L’anidride carbonica (CO2) normalmente è solida.,Vero,Falso,,F,1,18
+269,true_false,Gli estintori portatili pesano almeno 50 Kg.,Vero,Falso,,F,2,18
+270,true_false,Gli estintori portatili devono essere utilizzati da almeno due persone contemporaneamente.,Vero,Falso,,F,2,18
+271,true_false,L’estintore deve essere ubicato in posizione facilmente raggiungibile.,Vero,Falso,,V,2,18
+272,true_false,L’estintore deve essere verificato ogni otto mesi,Vero,Falso,,F,2,18
+273,true_false,Affinchè l’uso dell’estintore sia efficace indirizzare il getto verso la base del focolaio.,Vero,Falso,,V,4,18
+274,true_false,Affinchè l’uso dell’estintore sia efficace porsi contro vento.,Vero,Falso,,F,4,18
+275,true_false,Affinchè l’uso dell’estintore sia efficace indirizzare il getto sulla sommità delle fiamme.,Vero,Falso,,F,4,18
+276,true_false,Sull’ estintore di tipo approvato devono essere riportate le date delle revisioni effettuate.,Vero,Falso,,V,2,18
+277,true_false,"L’impianto idrico antincendio è costituito da: alimentazione, rete idrica e idranti o bocche da incendio.",Vero,Falso,,V,2,18
+278,true_false,L’impianto idrico antincendio è costituito da: estintori portatili e carrellati.,Vero,Falso,,F,2,18
+279,true_false,Gli idranti interni UNI45 devono essere posti in posizione tale che il getto possa raggiungere ogni punto del fabbricato.,Vero,Falso,,V,2,18
+280,true_false,Gli idranti interni UNI45 devono essere posti in posizione tale che il getto possa raggiungere soltanto le aree a maggior rischio d’incendio.,Vero,Falso,,F,2,18
+281,true_false,I gas che si sprigionano a seguito di un incendio dipendono principalmente dalla composizione chimica dei combustibili.,Vero,Falso,,V,1,18
+282,true_false,Una sostanza si dice tossica quando la sua azione è tale da compromettere le funzioni o l’esistenza di un organismo.,Vero,Falso,,V,1,18
+283,true_false,Una sostanza si dice tossica quando allo stato liquido emette vapori infiammabili.,Vero,Falso,,F,1,18
+284,true_false,Il fumo è causa di propagazione dell’incendio.,Vero,Falso,,V,1,18
+285,true_false,Il fumo è un prodotto della combustione che determina la diminuzione della temperatura.,Vero,Falso,,F,1,18
+286,true_false,L’autorespiratore protegge dal calore.,Vero,Falso,,F,4,18
+287,true_false,L’autorespiratore protegge dai gas di combustione.,Vero,Falso,,V,4,18
+288,true_false,In prevenzione incendi le misure protettive riducono le occasioni d’incendio.,Vero,Falso,,F,2,18
+289,true_false,In prevenzione incendi le misure protettive contengono le conseguenze dell'incendio.,Vero,Falso,,V,2,18
+290,true_false,In prevenzione incendi le misure protettive riducono le occasioni di incendio e contengono le conseguenze.,Vero,Falso,,F,2,18
+291,true_false,"I prodotti del processo di combustione sono: fiamma ,calore, gas caldi, fumi.",Vero,Falso,,V,1,18
+292,true_false,L’incendio di norma viene suddiviso in due fasi: a) Fase iniziale o ignizione;b) Fase finale o estinzione.,Vero,Falso,,F,1,18
+293,true_false,I fumi di un incendio sono formati da piccolissime particelle solide (aerosol) e liquide (nebbie o vapori condensati).,Vero,Falso,,V,1,18
+294,true_false,I liquidi infiammabili di categoria A hanno il punto di infiammabilità compreso tra 21°C e 65°C.,Vero,Falso,,F,1,19
+295,true_false,"Il metano ha una densità rispetto all’aria superiore a 0,8.",Vero,Falso,,F,1,19
+296,true_false,"Gli impianti di spegnimento automatico possono essere sia ad ""umido"" che a ""secco"" .",Vero,Falso,,V,2,19
+297,true_false,Caratteristica fondamentale della rete idrica antincendio è quella di dare la massima affidabilità in ogni momento.,Vero,Falso,,V,2,19
+298,true_false,"Il combustibile, il comburente e l'innesco fanno parte del triangolo del fuoco .",Vero,Falso,,V,1,19
+299,true_false,"Mancando uno degli elementi del triangolo del fuoco, si ha sempre l'incendio.",Vero,Falso,,F,1,19
+300,true_false,L'odore caratteristico dell'ossido di carbonio è simile all'odore di zolfo.,Vero,Falso,,F,1,19
+301,true_false,L'odore caratteristico dell'acido cianidrico è di mandorle amare.,Vero,Falso,,V,1,19
+302,true_false,L'ossido di carbonio è un gas inodore.,Vero,Falso,,V,1,19
+303,true_false,Il potere calorifico di un materiale rappresenta il calore sviluppato dall'unità di peso di quel materiale nel processo di combustione.,Vero,Falso,,V,1,19
+304,true_false,La reazione al fuoco è il grado di partecipazione di un materiale combustibile al fuoco cui è sottoposto in condizioni specifiche di prova.,Vero,Falso,,V,2,19
+305,true_false,La temperatura d'accensione è la minima temperatura necessaria per iniziare spontaneamente e mantenere la combustione.,Vero,Falso,,V,1,19
+306,true_false,Si intende per temperatura di infiammabilità la temperatura minima necessaria per iniziare spontaneamente e mantenere la combustione.,Vero,Falso,,F,1,19
+307,true_false,Si intende per temperatura di infiammabilità la temperatura minima alla quale un liquido sviluppa vapori che formano con l'aria una miscela infiammabile.,Vero,Falso,,V,1,19
+308,true_false,Si intende per temperatura di infiammabilità la quantità di combustibile nell'aria necessario per la propagazione della fiamma.,Vero,Falso,,F,1,19
+309,true_false,"I prodotti della combustione sono calore, gas di combustione, fumo.",Vero,Falso,,V,1,19
+310,true_false,"I prodotti della combustione sono perossidi organici, idrocarburi.",Vero,Falso,,F,1,19
+311,true_false,I prodotti della combustione sono il metano ed il propano.,Vero,Falso,,F,1,19
+312,true_false,Qualsiasi tipo di estinguente può essere usato su ogni tipo di incendio.,Vero,Falso,,F,1,19
+313,true_false,Qualche volta l'acqua può essere usata per spegnere un impianto elettrico sotto tensione che sta bruciando.,Vero,Falso,,F,1,19
+314,true_false,In caso d'incendio l'energia elettrica deve essere sempre staccata.,Vero,Falso,,V,3,19
+315,true_false,E' opportuno capovolgere un estintore durante l'opera di spegnimento quando le fiamme sono paricolarmente alte e vi sono liquidi infiammabili.,Vero,Falso,,F,4,19
+316,true_false,Utilizzando contemporaneamente due' estintori per ottenere la massima efficacia occorre agire ponendosi in modo da formare un angolo massimo di 90 gradi.,Vero,Falso,,V,4,19
+317,true_false,Utilizzando contemporaneamente due estintori per ottenere la massima efficacia occorre disporsi uno di fronte all'altro.,Vero,Falso,,F,4,19
+318,true_false,Utilizzando contemporaneamente più' estintori per ottenere la massima efficacia occorre agire in modo da far giungere l'estinguente sulla parte alta delle fiamme.,Vero,Falso,,F,4,19
+319,true_false,L'impianto Sprinkler è un tipo di estintore portatile.,Vero,Falso,,F,2,19
+320,true_false,E' chiamato Sprinkler un impianto antincendio a pioggia.,Vero,Falso,,V,2,19
+321,true_false,L'impianto sprinkler è un impianto antincendio con estinguente chiamato Sprinkler.,Vero,Falso,,F,2,19
+322,true_false,La benzina è il comburente e l'aria è il combustibile.,Vero,Falso,,F,1,19
+323,true_false,La benzina è il combustibile e l'aria è il comburente.,Vero,Falso,,V,1,19
+324,true_false,"I parametri di pericolosità delle sostanze infiammabili sono il limite inferiore di infiammabilità, limite superiore di infiammabilità, temperatura di autoaccensione, energia minima di innesco.",Vero,Falso,,V,1,19
+325,true_false,"I parametri di pericolosità delle sostanze infiammabili sono peso specifico, e viscosità.",Vero,Falso,,F,1,19
+326,true_false,La tossicità è la capacità della sostanza di arrecare danni all'organismo umano quando viene assorbita mediante inalazione ingestione o contatto cutaneo.,Vero,Falso,,V,1,19
+327,true_false,La tossicità è l'attitudine della sostanza a decomporsi in modo esplosivo.,Vero,Falso,,F,1,19
+328,true_false,Gli incendi vengono distinti in 7 classi.,Vero,Falso,,F,1,19
+329,true_false,Gli incendi vengono distinti in 4 classi.,Vero,Falso,,V,1,20
+330,true_false,Gli incendi vengono distinti in 5 classi e 3 sottogruppi.,Vero,Falso,,F,1,20
+331,true_false,Negli estintori il gas inerte propellente può essere l'anidride carbonica.,Vero,Falso,,V,2,20
+332,true_false,Negli estintori il gas inerte propellente può essere l'azoto.,Vero,Falso,,V,2,20
+333,true_false,Negli estintori il gas inerte propellente è l'aria compressa.,Vero,Falso,,F,2,20
+334,true_false,E' detta temperatura di infiammabilità la temperatura minima alla quale un determinato liquido infiammabile emette vapori che in miscela con l'aria possono accendersi a seguito di innesco.,Vero,Falso,,V,1,20
+335,true_false,"Gli impianti elettrici devono essere progettati ed eseguiti a regola d'arte, per evitare che gli stessi possono costituire fonte d'incendio.",Vero,Falso,,V,1,20
+336,true_false,Gli impianti elettrici devono essere progettati ed eseguiti a regola d'arte: per evitare che gli stessi possono costituire fonte d'incendio bisogna innalzare la temperatura dell'ambiente.,Vero,Falso,,F,1,20
+337,true_false,I naspi antincendio devono essere posizionati vicino al telefono.,Vero,Falso,,F,2,20
+338,true_false,"Viene indicata come ""fase di incendio generalizzato"" quella situazione in cui il materiale combustibile partecipa nella sua totalità alla combustione con valore della temperatura generalmente alto.",Vero,Falso,,V,1,20
+339,true_false,"Il "" flash over "" è una fase dell'incendio in cui la temperatura diminuisce.",Vero,Falso,,F,1,20
+340,true_false,"Il "" flash over "" è una fase dell'incendio in cui la temperatura cresce in tempi brevissimi fino a valori molto alti.",Vero,Falso,,V,1,20
+341,true_false,"Il "" flash over "" è l'istante di tempo in cui l'incendio dalla fase di espansione passa ad incendio generalizzato.",Vero,Falso,,V,1,20
+342,true_false,Un impianto automatico fisso di estinzione esclude inizialmente la necessità di intervento umano.,Vero,Falso,,V,2,20
+343,true_false,Un impianto automatico fisso di estinzione serve esclusivamente a dare l'allarme.,Vero,Falso,,F,2,20
+344,true_false,Un impianto automatico fisso di estinzione garantisce certamente la completa estinzione dell'incendio.,Vero,Falso,,F,2,20
+345,true_false,In uno stabilimento la rete antincendio è realizzata per essere utilizzata da parte di addetti alla sicurezza interna dello stabilimento.,Vero,Falso,,V,2,20
+346,true_false,In uno stabilimento la rete antincendio è realizzata per essere utilizzata dai visitatori.,Vero,Falso,,F,2,20
+347,true_false,Le polveri di carbone in sospensione nell'aria sono esplosive.,Vero,Falso,,V,1,20
+348,true_false,Le polveri di carbone in sospensione nell'aria non sono esplosive.,Vero,Falso,,F,1,20
+349,true_false,"Gli erogatori a schiuma sono adatti ad estinguere incendi di liquidi infiammabili (benzine,petrolio,etc.).",Vero,Falso,,V,2,20
+350,true_false,Gli erogatori a schiuma sono adatti ad estinguere incendi di apparati elettrici in funzione.,Vero,Falso,,F,2,20
+351,true_false,"I più comuni tipi di rilevatori di incendio sfruttano una delle seguenti manifestazioni caratteristiche del fenomeno della combustione: calore, luce, fumo, gas.",Vero,Falso,,V,2,20
+352,true_false,"I più comuni tipi di rilevatori di incendio sfruttano una delle seguenti manifestazioni caratteristiche del fenomeno della combustione: acqua, vapor d'acqua.",Vero,Falso,,F,2,20
+353,true_false,"La resistenza al fuoco (R) delle strutture, è la capacità di mantenere, tra l'altro, inalterate le caratteristiche di isolamento acustico.",Vero,Falso,,F,2,20
+354,true_false,Uno dei principali provvedimenti di protezione passiva consiste nella compartimentazione.,Vero,Falso,,V,2,20
+355,true_false,Uno dei principali provvedimenti di protezione passiva consiste nel divieto di fumare.,Vero,Falso,,F,2,20
+356,true_false,Uno dei principali provvedimenti di protezione passiva consiste nell'evitare l'uso di fiamme libere.,Vero,Falso,,F,2,20
+357,true_false,La prevenzione incendi ha lo scopo di rendere più eleganti gli edifici.,Vero,Falso,,F,1,20
+358,true_false,La prevenzione incendi ha lo scopo di ridurre la probabilità che l'incendio si manifesti e/o si propaghi.,Vero,Falso,,V,1,20
+359,true_false,"La reazione al fuoco di un materiale è riferita ai materiali di arredamento (moquettes, tendaggi).",Vero,Falso,,V,1,20
+360,true_false,I rilevatori automatici di incendio vengono normalmente posizionati in alto perchè non si vedano.,Vero,Falso,,F,2,21
+361,true_false,I rilevatori automatici di incendio vengono normalmente posizionati in alto perchè economicamente conveniente.,Vero,Falso,,F,2,21
+362,true_false,I rilevatori automatici di incendio vengono normalmente posizionati in alto perchè i prodotti della combustione vanno verso l'alto.,Vero,Falso,,V,2,21
+363,true_false,La capacità estinguente degli idrocarburi alogenati dipende dalla loro tossicità.,Vero,Falso,,F,1,21
+364,true_false,Tra gli elementi di protezione attiva si annoverano le distanze di sicurezza interne.,Vero,Falso,,F,2,21
+365,true_false,Tra gli elementi di protezione attiva si annoverano gli estintori.,Vero,Falso,,V,2,21
+366,true_false,Tra gli elementi di protezione attiva si annoverano le scale a prova di fumo.,Vero,Falso,,F,2,21
+367,true_false,Tra gli elementi di protezione attiva si annovera la compartizione.,Vero,Falso,,F,2,21
+368,true_false,Tra gli elementi di protezione attiva si annoverano le scale protette.,Vero,Falso,,F,2,21
+369,true_false,Tra gli elementi di protezione attiva si annovera l'addestramento antincendio del personale dipendente.,Vero,Falso,,V,2,21
+370,true_false,Tra gli elementi di protezione attiva si annovera la ventilazione naturale.,Vero,Falso,,F,2,21
+371,true_false,Tra gli elementi di protezione attiva si annoverano gli impianti di spegnimento automatico.,Vero,Falso,,V,2,21
+372,true_false,Tra gli elementi di protezione attiva si annoverano le uscite di sicurezza.,Vero,Falso,,F,2,21
+373,true_false,Tra gli elementi di protezione passiva si annoverano gli impianti di allarme acustico.,Vero,Falso,,F,2,21
+374,true_false,Tra gli elementi di protezione passiva si annoverano le luci di sicurezza.,Vero,Falso,,F,2,21
+375,true_false,Tra gli elementi di protezione passiva si annoverano le separazioni tra i reparti di lavorazione.,Vero,Falso,,V,2,21
+376,true_false,Tra gli elementi di protezione passiva si annoverano gli impianti sprinkler.,Vero,Falso,,F,2,21
+377,true_false,Tra gli elementi di protezione passiva si annoverano le vie d'esodo.,Vero,Falso,,V,2,21
+378,true_false,Tra gli elementi di protezione passiva si annoverano gli estintori.,Vero,Falso,,F,2,21
+379,true_false,In caso di incendio in edifici civili o industriali è fatto divieto assoluto di usare le scale protette.,Vero,Falso,,F,3,21
+380,true_false,In caso di incendio in edifici civili o industriali è fatto divieto assoluto di usare gli idranti.,Vero,Falso,,F,3,21
+381,true_false,In caso di incendio in edifici civili o industriali è fatto divieto assoluto di usare gli ascensori.,Vero,Falso,,V,3,21
+382,true_false,In caso di incendio in edifici civili o industriali è fatto divieto assoluto di usare gli estintori.,Vero,Falso,,F,3,21
+383,true_false,In caso di incendio in edifici civili o industriali è fatto divieto assoluto di usare i montacarichi.,Vero,Falso,,V,3,21
+384,true_false,In caso di incendio in edifici civili o industriali è fatto divieto assoluto di usare le scale esterne.,Vero,Falso,,F,3,21
+385,true_false,La produzione di calore è una manifestazione caratteristica dell'incendio.,Vero,Falso,,V,1,21
+386,true_false,"Alcuni tipi di rilevatori di incendio sfruttano, per il loro funzionamento manifestazioni caratteristiche della combustione come la luce.",Vero,Falso,,V,2,21
+387,true_false,Le ringhiere delle scale devono essere capaci di sopportare una temperatura superiore a 100° per almeno 30 minuti primi.,Vero,Falso,,F,2,21
+388,true_false,Le ringhiere delle scale devono essere capaci di sopportare la spinta della folla.,Vero,Falso,,V,2,21
+389,true_false,Un incendio si può propagare da un edificio ad un altro adiacente a causa di presenza di umidità.,Vero,Falso,,F,2,21
+390,true_false,Una adeguata ventilazione serve a sottrarre calore all'ambiente e ritardare la fase di flash over.,Vero,Falso,,V,2,21
+391,true_false,Una adeguata ventilazione serve a sottrarre calore all'ambiente e ritardare l'evacuazione.,Vero,Falso,,F,2,21
+392,true_false,Le classi di reazione al fuoco dei materiali sono determinate con prove di laboratorio.,Vero,Falso,,V,2,21
+393,true_false,Le classi di reazione al fuoco dei materiali sono determinate con un esame visivo.,Vero,Falso,,F,2,21
+394,true_false,La funzione dei muri tagliafuoco è di impedire la trasmissione del fuoco da una parte all'altra della struttura.,Vero,Falso,,V,2,22
+395,true_false,La funzione dei muri tagliafuoco è di contenere e proteggere gli impianti elettrici.,Vero,Falso,,F,2,22
+396,true_false,"In un ambiente, per ridurre i danni provocati da un'esplosione, si realizzano adatte superfici il cui scopo è cedere per dare sfogo alle elevate pressioni prodotte dall'esplosione.",Vero,Falso,,V,2,22
+397,true_false,"0, 1, 2 sono numeri che corrispondono a classi di reazione al fuoco.",Vero,Falso,,V,2,22
+398,true_false,"0, 1, 2 sono numeri che corrispondono a classi di resistenza al fuoco.",Vero,Falso,,F,2,22
+399,true_false,L' anidride solforosa può essere un prodotto della combustione.,Vero,Falso,,V,1,22
+400,true_false,Il vapore acqueo può essere un prodotto della combustione.,Vero,Falso,,V,1,22
+401,true_false,La resistenza al fuoco di un elemento strutturale in acciaio si può migliorare rivestendolo con malta di vermiculite - gesso.,Vero,Falso,,V,2,22
+402,true_false,La resistenza al fuoco di un elemento strutturale in acciaio si può migliorare rivestendolo coi seguenti materiali: intonaco di cemento - vermiculite.,Vero,Falso,,V,2,22
+403,true_false,La resistenza al fuoco di un elemento strutturale in acciaio si può migliorare rivestendolo con alluminio anodizzato.,Vero,Falso,,F,2,22
+404,true_false,"Per resistenza al fuoco delle strutture portanti si intende una proprietà della struttura che, esposta al fuoco, seguita ad assolvere la funzione statica cui è normalmente destinata.",Vero,Falso,,V,2,22
+405,true_false,Soltanto le sostanze liquide e gassose sono combustibili.,Vero,Falso,,F,1,22
+406,true_false,I comburenti sono sostanze che non partecipano alla combustione.,Vero,Falso,,F,1,22
+407,true_false,Ogni sostanza infiammabile ha il proprio campo di infiammabilità .,Vero,Falso,,V,1,22
+408,true_false,Le polveri di alcune sostanze possono essere esplosive.,Vero,Falso,,V,1,22
+409,true_false,L'attività di prevenzione incendi si articola in prevenzione e protezione.,Vero,Falso,,V,2,22
+410,true_false,Uno degli obiettivi principali del Piano di Emergenza è la definizione delle procedure di evacuazione delle persone.,Vero,Falso,,V,3,22
+411,true_false,Uno degli obiettivi principali del Piano di Emergenza è la riduzione della frequenza di accadimento dell'incendio.,Vero,Falso,,F,3,22
+412,true_false,Uno degli obiettivi principali del Piano di Emergenza è l'individuazione della reazione al fuoco dei materiali.,Vero,Falso,,F,3,22
+413,true_false,In caso di principio d'incendio si deve tentare lo spegnimento con qualsiasi mezzo e ad ogni costo.,Vero,Falso,,F,3,22
+414,true_false,In caso di principio d'incendio si deve tentare di iniziare lo spegnimento con mezzi portatili.,Vero,Falso,,V,3,22
+415,true_false,"Le procedure da adottare nelle chiamate di soccorso sono fornire indirizzo e numero di telefono, tipo di emergenza in corso, persone coinvolte, reparto coinvolto, stadio dell'evento e notizie sui materiali coinvolti e sul percorso stradale seguito.",Vero,Falso,,V,3,22
+416,true_false,Occorre dare collaborazione ai VVF in caso di intervento solo se l'evento è di grosse dimensioni.,Vero,Falso,,F,3,22
+417,true_false,"Occorre dare collaborazione ai VVF in caso di intervento sempre, perchè la conoscenza dei luoghi e l'esperienza lavorativa consente un migliore svolgimento dell'intervento.",Vero,Falso,,V,3,22
+418,true_false,In caso d'incendio è possibile usare l'ascensore solo se il capo ufficio dice che lo stesso è funzionante.,Vero,Falso,,F,3,22
+419,true_false,In caso d'incendio è possibile usare l'ascensore solo quando l'incendio ha coinvolto il piano interrato e non si è ancora propagato ai piani alti dell'edificio.,Vero,Falso,,F,3,22
+420,true_false,In caso d'incendio mai e per nessun motivo è possibile usare l'ascensore.,Vero,Falso,,V,3,22
+421,true_false,Se si deve attraversare in un'emergenza un ambiente invaso dal fumo è preferibile camminare chinati e respirare tramite un fazzoletto preferibilmente bagnato.,Vero,Falso,,V,3,22
+422,true_false,"E' preferibile affrontare un incendio con estintori portatili solo se si tratta di un fuoco di classe ""A"".",Vero,Falso,,F,3,22
+423,true_false,E' preferibile affrontare un incendio con estintori portatili quando le dimensioni del focolaio sono tali da poter essere fronteggiate con tali mezzi.,Vero,Falso,,V,3,22
+424,true_false,Le misure di protezione passiva sono adottate per prevenire l'insorgere dell'incendio.,Vero,Falso,,F,2,22
+425,true_false,Le misure di protezione passiva sono adottate per limitare i danni dell'incendio.,Vero,Falso,,V,2,23
+426,true_false,"L'elemento costruttivo che, a seguito di una predeterminata sollecitazione termica mantiene la sola stabilità per un'ora, si identifica con il simbolo: R 60.",Vero,Falso,,V,2,23
+427,true_false,"L'elemento costruttivo che, a seguito di una predeterminata sollecitazione termica mantiene la sola stabilità per un'ora, si identifica con il simbolo: R30.",Vero,Falso,,F,2,23
+428,true_false,Il numero e le dimensioni delle uscite di sicurezza sono proporzionali al numero di persone presenti nei locali.,Vero,Falso,,V,2,23
+429,true_false,Il numero e le dimensioni delle uscite di sicurezza sono proporzionali al numero di addetti alla sicurezza.,Vero,Falso,,F,2,23
+430,true_false,Il numero e le dimensioni delle uscite di sicurezza sono proporzionali al numero di estintori previsti dalla normativa in materia.,Vero,Falso,,F,2,23
+431,true_false,La segnaletica di sicurezza deve indicare fra l'altro la posizione degli estintori.,Vero,Falso,,V,2,23
+432,true_false,La segnaletica di sicurezza deve indicare fra l'altro i muri tagliafuoco.,Vero,Falso,,F,2,23
+433,true_false,La segnaletica di sicurezza deve indicare fra l'altro la posizione degli evacuatori di fumo e calore.,Vero,Falso,,F,2,23
+434,true_false,In mancanza di energia elettrica l'illuminazione di sicurezza garantisce il proseguimento dell'attività lavorativa.,Vero,Falso,,F,2,23
+435,true_false,In mancanza di energia elettrica l'illuminazione di sicurezza garantisce la sufficiente illuminazione delle vie di esodo.,Vero,Falso,,V,2,23
+436,true_false,Per spegnere l'incendio di un quadro elettrico in tensione si deve usare l'acqua a getto pieno in mancanza di estintori.,Vero,Falso,,F,3,23
+437,true_false,In una manichetta a corredo dell'idrante i raccordi sono un raccordo maschio e un raccordo femmina.,Vero,Falso,,V,4,23
+438,true_false,In una manichetta a corredo dell'idrante i raccordi sono dello stesso tipo .,Vero,Falso,,F,4,23
+439,true_false,In una manichetta a corredo dell'idrante i raccordi sono a scelta della ditta fornitrice.,Vero,Falso,,F,4,23
+440,true_false,"E' opportuno, prima di avvicinarsi all'incendio, provare l'estintore perchè potrebbe essere non utilizzabile.",Vero,Falso,,V,4,23
+441,true_false,"E' opportuno, prima di avvicinarsi all'incendio, non provare l'estintore perchè andrebbe sprecato parte dell'agente estinguente.",Vero,Falso,,F,4,23
+442,true_false,"Nel caso di un uso contemporaneo di due estintori, gli operatori devono disporsi uno di fronte all'altro per intervenire meglio sull'incendio.",Vero,Falso,,F,4,23
+443,true_false,"Nel caso di un uso contemporaneo di due estintori, gli operatori devono disporsi tenendo un angolo rispetto al fuoco non superiore a 90°.",Vero,Falso,,V,4,23
+444,true_false,"Nel caso di un uso contemporaneo di due estintori, gli operatori devono disporsi nella posizione che capita.",Vero,Falso,,F,4,23
+445,true_false,Per ridurre una tubazione da 70 mm a 45 mm basta incastrare la tubazione piccola in quella più grossa.,Vero,Falso,,F,4,23
+446,true_false,Per ridurre una tubazione da 70 mm a 45 mm si può usare un ripartitore o divisore.,Vero,Falso,,V,4,23
+447,true_false,Ridurre una tubazione da 70 mm a 45 mm non è mai possibile.,Vero,Falso,,F,4,23
+448,true_false,Lo scopo principale di un piano di emergenza è la corretta gestione degli eventi incidentali qualora si verifichino.,Vero,Falso,,V,3,23
+449,true_false,Lo scopo principale di un piano di emergenza è annotare il numero di eventi che si verificano in un'azienda.,Vero,Falso,,F,3,23
+450,true_false,Lo scopo principale di un piano di emergenza è evitare che un incidente possa accadere.,Vero,Falso,,F,3,23
+451,true_false,Quando si scopre un incendio occorre comportarsi secondo le procedure stabilite dal piano di emergenza.,Vero,Falso,,V,3,23
+452,true_false,Il combustibile è l'aria necessaria alla combustione.,Vero,Falso,,F,1,23
+453,true_false,"Il combustibile è una sostanza solida, liquida o gassosa che brucia.",Vero,Falso,,V,1,23
+454,true_false,Il punto d'infiammabilità è la temperatura massima raggiunta dal prodotto durante la fase di massimo incendio.,Vero,Falso,,F,1,23
+455,true_false,La combustione delle sostanze solide è influenzata dalla pezzatura e forma del materiale.,Vero,Falso,,V,1,23
+456,true_false,Gli incendi di classe A sono incendi di materiali liquidi.,Vero,Falso,,F,1,23
+457,true_false,Gli incendi di classe A sono incendi di materiali solidi.,Vero,Falso,,V,1,23
+458,true_false,Gli incendi di classe A sono incendi di gas.,Vero,Falso,,F,1,24
+459,true_false,Nella fase d'incendio generalizzato lo spegnimento è facile.,Vero,Falso,,F,1,24
+460,true_false,Nella fase d'incendio generalizzato lo spegnimento è agevole.,Vero,Falso,,F,1,24
+461,true_false,Nella fase d'incendio generalizzato lo spegnimento è difficile.,Vero,Falso,,V,1,24
+462,true_false,Una temperatura di circa 50°C sul corpo umano non provoca danni.,Vero,Falso,,F,1,24
+463,true_false,Durante un incendio si sviluppano gas tossici e inquinanti.,Vero,Falso,,V,1,24
+464,true_false,L'ossido di carbonio (CO) è presente quando scarseggia il comburente (ossigeno).,Vero,Falso,,V,1,24
+465,true_false,L'estinzione di un incendio si può ottenere per ventilazione.,Vero,Falso,,F,1,24
+466,true_false,L'estinzione di un incendio si può ottenere per soffocamento.,Vero,Falso,,V,1,24
+467,true_false,L'estinzione di un incendio si può ottenere per spostamento dei combustibili.,Vero,Falso,,V,1,24
+468,true_false,Un estintore è un apparecchio contenente un agente estinguente.,Vero,Falso,,V,2,24
+469,true_false,Un estintore è un apparecchio che contiene un liquido infiammabile.,Vero,Falso,,F,2,24
+470,true_false,Un estintore è un apparecchio che contiene un agente comburente.,Vero,Falso,,F,2,24
+471,true_false,La scelta di un estintore va fatta in base alla marca ed al colore.,Vero,Falso,,F,2,24
+472,true_false,La scelta di un estintore va fatta in base al tipo di incendio ipotizzabile nel locale da proteggere.,Vero,Falso,,V,2,24
+473,true_false,L'estintore va usato avendo cura che l'operatore si trovi sopravvento.,Vero,Falso,,V,4,24
+474,true_false,L'estintore va usato avendo cura che l'operatore si trovi sottovento.,Vero,Falso,,F,4,24
+475,true_false,L'estintore va usato avendo cura che l'operatore si trovi a circa 20 metri dalle fiamme.,Vero,Falso,,F,4,24
+476,true_false,La schiuma è un agente estinguente costituito da acqua e aria.,Vero,Falso,,F,1,24
+477,true_false,S' inizia l' opera di estinzione di un incendio con la garanzia di avere almeno un estintore di tipo carrellato.,Vero,Falso,,F,3,24
+478,true_false,S' inizia l' opera di estinzione di un incendio con la garanzia di avere una via di fuga sicura alle proprie spalle.,Vero,Falso,,V,3,24
+479,true_false,Gli impianti di rilevazione automatica d'incendio consentono il la misura esatta della temperatura dei locali.,Vero,Falso,,F,2,24
+480,true_false,Gli impianti di rilevazione automatica d'incendio consentono tempi di intervento brevi.,Vero,Falso,,V,2,24
+481,true_false,"Gli evacuatori di fumo e calore consentono, fra l'altro, di agevolare lo sfollamento delle persone.",Vero,Falso,,V,2,24
+482,true_false,"Gli evacuatori di fumo e calore consentono, fra l'altro, di evitare che le fiamme emettano fumo.",Vero,Falso,,F,2,24
+483,true_false,"Gli evacuatori di fumo e calore consentono, fra l'altro, di ritardare il momento di flash - over (incendio generalizzato).",Vero,Falso,,V,2,24
+484,true_false,"I ""naspi"" sono speciali idranti più piccoli e maneggevoli dei normali.",Vero,Falso,,V,2,24
+485,true_false,"I ""naspi"" sono speciali idranti più ingombranti dei normali, ma con maggior portata.",Vero,Falso,,F,2,24
+486,true_false,La ventilazione di locali a rischio di incendio è utile.,Vero,Falso,,V,2,24
+487,true_false,La ventilazione di locali a rischio di incendio è dannosa.,Vero,Falso,,F,2,24
+488,true_false,Ad ogni presa di corrente deve essere collegata solo un'utenza di carico adeguato.,Vero,Falso,,V,2,24
+489,true_false,Il piano d'emergenza deve essere molto semplice.,Vero,Falso,,V,3,24
+490,true_false,Il piano d'emergenza deve essere complesso e dettagliato.,Vero,Falso,,F,3,24
+491,true_false,La richiesta telefonica di intervento dei soccorsi esterni deve essere breve e concitata.,Vero,Falso,,F,3,24
+492,true_false,La richiesta telefonica di intervento dei soccorsi esterni deve essere dettagliata e calma.,Vero,Falso,,V,3,24
+493,true_false,Gli estintori sono mezzi di estinzione fissi.,Vero,Falso,,F,2,24
+494,true_false,Gli estintori sono mezzi di estinzione mobili.,Vero,Falso,,V,2,24
+495,true_false,Un estintore di classe BC è in grado di spegnere un principio di incendio di combustibili solidi.,Vero,Falso,,F,2,24
+496,true_false,Un estintore di classe BC è in grado di spegnere un principio di incendio di liquidi e gas combustibili.,Vero,Falso,,V,2,25
+497,true_false,Un estintore di classe BC è in grado di spegnere un principio di incendio di combustibili solidi e gas infiammabili.,Vero,Falso,,F,2,25
+498,true_false,Gli idranti sono mezzi di estinzione di tipo mobile.,Vero,Falso,,F,2,25
+499,true_false,Gli idranti sono mezzi di estinzione di tipo fisso.,Vero,Falso,,V,2,25
+500,true_false,Gli idranti stradali sono derivati da automezzo antincendio.,Vero,Falso,,F,2,25
+501,true_false,"Gli idranti stradali sono derivati da un corso d'acqua (fiume,torrente).",Vero,Falso,,F,2,25
+502,true_false,Gli idranti stradali sono derivati dall'acquedotto del centro abitato.,Vero,Falso,,V,2,25
+503,true_false,In caso di incendio bisogna telefonare al numero telefonico 118.,Vero,Falso,,F,3,25
+504,true_false,In caso di incendio bisogna telefonare al numero telefonico 115.,Vero,Falso,,V,3,25
+505,true_false,Le vie di esodo devono essere prive di ostacoli.,Vero,Falso,,V,3,25
+506,true_false,Le vie di esodo devono essere poco visibili.,Vero,Falso,,F,3,25
+507,true_false,Le vie di esodo devono essere di altezza minore di 2 metri..,Vero,Falso,,F,3,25
+508,true_false,La segnaletica che indica le uscite di sicurezza è di colore rosso.,Vero,Falso,,F,2,25
+509,true_false,La segnaletica che indica le uscite di sicurezza è di colore azzurro.,Vero,Falso,,F,2,25
+510,true_false,La segnaletica che indica le uscite di sicurezza è di colore verde.,Vero,Falso,,V,2,25
+511,true_false,Per evitare che la combustione si verifichi spontaneamente (senza innesco) la temperatura dell'ambiente va mantenuta al di sotto della temperatura di accensione.,Vero,Falso,,V,1,25
+512,true_false,L'acqua è un buon estinguente in quanto sottrae calore all'incendio.,Vero,Falso,,V,1,25
+513,true_false,L'acqua è un buon estinguente in quanto può essere utilizzata su tutti i materiali.,Vero,Falso,,F,1,25
+514,true_false,Se un liquido si trova ad una temperatura superiore alla propria temperatura di infiammabilità emette dei vapori in quantità tale da formare con l’aria una miscela che si accende in presenza di un innesco.,Vero,Falso,,V,1,25
+515,true_false,Il campo di infiammabilità di un gas è sempre delimitato dal limite superiore e limite inferiore di infiammabilità.,Vero,Falso,,V,1,25
+516,true_false,Gli estintori e gli idranti devono risultare ubicati in posizione segnalata con appositi cartelli e risultare costantemente fruibili.,Vero,Falso,,V,2,25
+517,true_false,Gli estintori e gli idranti devono risultare bene nascosti per evitare il rischio di furti e danneggiamenti.,Vero,Falso,,F,2,25
+518,true_false,Una rete di idranti UNI 45 deve essere mantenuta costantemente sotto pressione.,Vero,Falso,,V,2,25
+519,true_false,"Le uscite di sicurezza, visto che non sono normalmente utilizzate, possono rimanere, durante l’esercizio dell’attività, chiuse a chiave.",Vero,Falso,,F,3,25
+520,true_false,La temperatura alla quale è conservata una sostanza combustibile solida condiziona la facilita’ di innesco di un incendio.,Vero,Falso,,V,1,25
+521,true_false,Le benzine hanno una temperatura di infiammabilità superiore a 21°C,Vero,Falso,,F,1,25
+522,true_false,Le benzine hanno una temperatura di infiammabilità minore di 21°C,Vero,Falso,,V,1,25
+523,true_false,"I gas con densità relativa all’aria maggiore di 0,8 sono da considerarsi gas pesanti.",Vero,Falso,,V,1,25
+524,true_false,Il carico d’incendio di un locale si calcola sommando i quantitativi dei combustibili presenti in quel locale.,Vero,Falso,,V,2,25
+525,true_false,L’intervento della squadra antincendio e’ finalizzato ad estinguere gli incendi in sostituzione dei Vigili del fuoco .,Vero,Falso,,F,3,25
+526,true_false,L’intervento della squadra antincendio e’ finalizzato ad estinguere gli incendi che si trovano nella fase iniziale.,Vero,Falso,,V,3,25
+527,true_false,L’obbligo di segnalare eventuali pericoli nell’attività vige per tutti i dipendenti dell'unità lavorativa.,Vero,Falso,,V,3,25
+528,true_false,L’obbligo di segnalare eventuali pericoli nell’attività vige esclusivamente per i componenti del Servizio di prevenzione e protezione antincendio.,Vero,Falso,,F,3,25
+529,true_false,La squadra antincendio non ha tra i propri compiti quello di assicurare il rispetto delle condizioni e limitazioni di esercizio.,Vero,Falso,,F,3,25
+530,true_false,La squadra antincendio ha tra i propri compiti quello di assicurare il rispetto delle condizioni e limitazioni di esercizio.,Vero,Falso,,V,3,25
+531,true_false,I comburenti sono sostanze che non partecipano alla combustione.,Vero,Falso,,F,1,25
+532,true_false,I comburenti sono sostanze che partecipano alla combustione.,Vero,Falso,,V,1,26
+533,true_false,"Durante un incendio all'interno di un edificio di notevole altezza e con presenza di molte persone la squadra antincendio, ai fini della loro evacuazione, indirizzerà le stesse verso scale a prova di fumo ove esistano.",Vero,Falso,,V,3,26
+534,true_false,Durante un incendio all'interno di un edificio di notevole altezza e con presenza di molte persone la squadra antincendio ai fini della loro evacuazione dovrà indirizzare le stesse verso gli ascensori.,Vero,Falso,,F,3,26
+535,true_false,In caso di incendio in edifici civili o industriali si possono usare gli ascensori antincendio.,Vero,Falso,,V,3,26
+536,true_false,Fra i principali provvedimenti di prevenzione incendi vi è quello di evitare l'uso di fiamme libere.,Vero,Falso,,V,1,26
+537,true_false,Tra gli elementi di protezione passiva si annoverano le scale a prova di fumo.,Vero,Falso,,V,2,26
+538,true_false,Il vapore acqueo è uno dei prodotti della combustione.,Vero,Falso,,V,1,26
+539,true_false,Durante l'evacuazione dal posto di lavoro si può tornare indietro per riprendere gli oggetti dimenticati.,Vero,Falso,,F,3,26
+540,true_false,Durante l'evacuazione dal posto di lavoro non si può tornare indietro per riprendere gli oggetti dimenticati.,Vero,Falso,,V,3,26
+541,true_false,Il raffreddamento rappresenta l'unica azione estinguente possibile in caso d'incendio.,Vero,Falso,,F,1,26
+542,true_false,Il raffreddamento non rappresenta l'unica azione estinguente possibile in caso d'incendio.,Vero,Falso,,V,1,26
+543,true_false,Il getto di un estintore raggiunge i 20 metri.,Vero,Falso,,F,4,26
+544,true_false,Il getto di un estintore non raggiunge i 20 metri.,Vero,Falso,,V,4,26
+545,true_false,Generalmente un estintore ad anidride carbonica è efficace soprattutto all'aperto e in presenza di forte ventilazione.,Vero,Falso,,F,1,26
+546,true_false,Generalmente un estintore ad anidride carbonica non è efficace all'aperto e in presenza di forte ventilazione.,Vero,Falso,,V,1,26
+547,true_false,La combustione avviene ogni qualvolta si crea una miscela tra due materiali combustibili.,Vero,Falso,,F,1,26
+548,true_false,L'autorespiratore è un dispositivo di protezione attiva.,Vero,Falso,,F,4,26
+549,true_false,Un impianto di rilevazione automatica non può azionare un impianto di spegnimento automatico.,Vero,Falso,,F,2,26
+550,true_false,Un impianto di rilevazione automatica può azionare un impianto di spegnimento automatico.,Vero,Falso,,V,2,26
